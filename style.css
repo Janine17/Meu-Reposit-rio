@@ -1,0 +1,79 @@
+/* Fonte e Reset */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  background: #4a90e2;
+  color: white;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header h2 {
+  font-weight: 400;
+  margin-top: 0.5rem;
+}
+
+/* Conteúdo principal */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+#foto-perfil {
+  display: block;
+  margin: 1rem auto;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #4a90e2;
+}
+
+/* Habilidades */
+#habilidades ul {
+  list-style: none;
+  padding: 0;
+}
+
+#habilidades li {
+  background: #e3eaf3;
+  margin: 0.5rem 0;
+  padding: 0.7rem;
+  border-radius: 8px;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  background: #222;
+  color: white;
+  padding: 1.5rem 1rem;
+}
+
+footer a {
+  color: #4a90e2;
+  text-decoration: none;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #50e3c2;
+}
